@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFrameworks>net472;net10.0</TargetFrameworks>
+    <RootNamespace></RootNamespace>
+    <OptionStrict>On</OptionStrict>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- PLACEHOLDER: version of the next release of SinumerikNet.Advanced, to be agreed internally. -->
+    <PackageReference Include="SinumerikNet.Advanced" Version="0.0.0-placeholder" />
+  </ItemGroup>
+</Project>

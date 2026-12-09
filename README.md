@@ -1,8 +1,8 @@
-# SINUMERIK .NET SDK Samples
-Here you will find sample projects for C# and VB.NET to guide developers of SINUMERIK applications using our SINUMERIK .NET SDKs. Each sample is provided as it is without any promise regarding its accuracy and correctness especially in productive environments.
+# TNX-S LINK .NET SDK Samples
+Here you will find sample projects for C# and VB.NET to guide developers of SINUMERIK applications using our TNX-S LINK .NET SDK. Each sample is provided as it is without any promise regarding its accuracy and correctness especially in productive environments.
 
 ## SDK
-All the samples/projects provided in this repository rely on our SINUMERIK .NET SDK (SinumerikNet.Advanced):
+All the samples/projects provided in this repository rely on our TNX-S LINK .NET SDK (SinumerikNet.Advanced):
  * [NuGet Package](https://www.nuget.org/packages/SinumerikNet.Advanced/)
  * [ZIP Archive](https://docs.traeger.de/downloads?do=download_latest&name=sinumeriknet.advanced&type=zip)
  * [Development Guide](https://docs.traeger.de/en/software/sdk/sinumerik/net/development.guide)

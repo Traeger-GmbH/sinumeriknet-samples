@@ -8,12 +8,13 @@ namespace Events
     public class Program
     {
         /// <summary>
-        /// This sample demonstrates how to implement an app which subscribes the events of the NCU (= PLC + NCK).
+        /// This sample demonstrates how to implement an app which subscribes to the alarms and
+        /// messages of the NCK and of the integrated PLC.
         /// </summary>
         public static void Main()
         {
-            // The following setup connects to a Sinumerik SolutionLine (Sl)
-            // Just replace "sl" with "pl" to connect to a Sinumerik PowerLine instead.
+            // The following setup connects to a SINUMERIK 840D sl. Replace "s840d.sl" with
+            // "s840d.pl" for a SINUMERIK 840D pl, or with "one" for a SINUMERIK ONE.
             using (var client = new SinumerikClient("s840d.sl://192.168.0.80")) {
                 client.Connect();
                 client.SubscribeEvents(HandleEvents);

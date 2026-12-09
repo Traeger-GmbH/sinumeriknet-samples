@@ -18,6 +18,9 @@ dotnet sln add ./NcApp/NcApp.csproj
 ## 2. Implement NC App
 
 ```csharp
+using System;
+using Sinumerik.Advanced;
+
 using (var client = new SinumerikClient("s840d.sl://192.168.0.80")) {
     client.Connect();
 
