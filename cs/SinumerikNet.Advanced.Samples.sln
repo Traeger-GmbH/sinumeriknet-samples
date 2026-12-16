@@ -21,9 +21,9 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FileSystem.Transfer", "Basi
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tools.Manage", "Basic\Tools.Manage\Tools.Manage.csproj", "{29A01601-9B88-44C2-A7E0-AE713246F58A}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Trace.PowerLine", "Basic\Trace.PowerLine\Trace.PowerLine.csproj", "{7A14BAE3-EBFD-4CBB-A015-E37186B79AAA}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Trace.Servo", "Basic\Trace.Servo\Trace.Servo.csproj", "{7A14BAE3-EBFD-4CBB-A015-E37186B79AAA}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Trace.SolutionLine", "Basic\Trace.SolutionLine\Trace.SolutionLine.csproj", "{123FDA4D-5BF7-493D-A27F-02F97669399F}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Trace.Operate", "Basic\Trace.Operate\Trace.Operate.csproj", "{123FDA4D-5BF7-493D-A27F-02F97669399F}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Plc.Data", "Basic\Plc.Data\Plc.Data.csproj", "{2DA52A39-7952-4077-853B-912C2E040119}"
 EndProject

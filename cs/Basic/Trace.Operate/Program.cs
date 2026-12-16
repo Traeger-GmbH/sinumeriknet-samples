@@ -1,6 +1,6 @@
 ﻿// Copyright (c) Traeger Industry Components GmbH. All Rights Reserved.
 
-namespace Trace.PowerLine
+namespace Trace.Operate
 {
     using System;
     using Sinumerik.Advanced;
@@ -8,22 +8,23 @@ namespace Trace.PowerLine
     public class Program
     {
         /// <summary>
-        /// This sample demonstrates how to record a servo trace on a SINUMERIK 840D pl. It
+        /// This sample demonstrates how to record a trace session on a SINUMERIK 840D sl. It
         /// requires a license which includes the monitoring feature (Monitoring+).
         /// </summary>
         public static void Main()
         {
             // A SINUMERIK ONE does not support traces.
-            using (var client = new SinumerikClient("s840d.pl://192.168.0.80")) {
+            using (var client = new SinumerikClient("s840d.sl://192.168.0.80")) {
                 client.Connect();
 
-                var setup = new NckPowerLineTraceSetup();
-                setup.Trace1.Enable(
-                        axis: NckPowerLineTrace.TraceAxis.X1,
-                        signal: NckPowerLineTrace.TraceSignal.ActualValueMeasuringSystem1);
-                setup.Duration = 3000;
+                var session = new NckOperateTraceSetup();
+                session.Capture.SampleRate.Ipo1SampleRate = 0.004;
+                session.Capture.Signals.Add(new NckOperateTraceCapture.SignalSettings {
+                    Name = "/Channel/MachineAxis/measPos1[u1, 1]",
+                    DataType = "double"
+                });
 
-                var data = client.RecordTrace(setup);
+                var data = client.RecordTrace(session, duration: TimeSpan.FromSeconds(3));
 
                 foreach (var signal in data.Signals) {
                     Console.WriteLine($"{signal.Name} ({signal.SamplePeriod.TotalMilliseconds} ms)");

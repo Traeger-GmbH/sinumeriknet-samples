@@ -3,7 +3,7 @@
 Imports System
 Imports Sinumerik.Advanced
 
-Namespace Trace.SolutionLine
+Namespace Trace.Operate
     Public Class Program
         ''' <summary>
         ''' This sample demonstrates how to record a trace session on a SINUMERIK 840D sl. It
@@ -14,9 +14,9 @@ Namespace Trace.SolutionLine
             Using client = New SinumerikClient("s840d.sl://192.168.0.80")
                 client.Connect()
 
-                Dim session = New NckSolutionLineTraceSetup()
+                Dim session = New NckOperateTraceSetup()
                 session.Capture.SampleRate.Ipo1SampleRate = 0.004
-                session.Capture.Signals.Add(New NckSolutionLineTraceCapture.SignalSettings With {
+                session.Capture.Signals.Add(New NckOperateTraceCapture.SignalSettings With {
                     .Name = "/Channel/MachineAxis/measPos1[u1, 1]",
                     .DataType = "double"
                 })

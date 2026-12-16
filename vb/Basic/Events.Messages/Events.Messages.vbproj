@@ -7,7 +7,6 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <!-- PLACEHOLDER: version of the next release of SinumerikNet.Advanced, to be agreed internally. -->
-    <PackageReference Include="SinumerikNet.Advanced" Version="0.0.0-placeholder" />
+    <PackageReference Include="SinumerikNet.Advanced" Version="2.1.0" />
   </ItemGroup>
 </Project>
