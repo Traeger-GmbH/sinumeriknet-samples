@@ -19,9 +19,9 @@ Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Plc.Data", "Basic\Plc.Data\
 EndProject
 Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Tools.Manage", "Basic\Tools.Manage\Tools.Manage.vbproj", "{6AB3EF31-1645-45CC-99A6-B19A108278A5}"
 EndProject
-Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Trace.PowerLine", "Basic\Trace.PowerLine\Trace.PowerLine.vbproj", "{5F104CFB-0ACF-4646-89CF-7419B5141614}"
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Trace.Servo", "Basic\Trace.Servo\Trace.Servo.vbproj", "{5F104CFB-0ACF-4646-89CF-7419B5141614}"
 EndProject
-Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Trace.SolutionLine", "Basic\Trace.SolutionLine\Trace.SolutionLine.vbproj", "{C934351D-A951-44B6-9660-D6CFA06E9C0B}"
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Trace.Operate", "Basic\Trace.Operate\Trace.Operate.vbproj", "{C934351D-A951-44B6-9660-D6CFA06E9C0B}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Scenarios", "Scenarios", "{3AD4E1A9-FDA2-34BD-403E-3093DEEBD16E}"
 EndProject
