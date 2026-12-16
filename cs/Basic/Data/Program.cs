@@ -12,9 +12,9 @@ namespace Data
         /// </summary>
         public static void Main()
         {
-            // The following setup connects to a Sinumerik SolutionLine (Sl)
-            // Just replace "sl" with "pl" to connect to a Sinumerik PowerLine instead.
-            using (var client = new SinumerikClient("s840d.sl://192.168.0.131")) {
+            // The following setup connects to a SINUMERIK 840D sl. Replace "s840d.sl" with
+            // "s840d.pl" for a SINUMERIK 840D pl, or with "one" for a SINUMERIK ONE.
+            using (var client = new SinumerikClient("s840d.sl://192.168.0.80")) {
                 client.Connect();
 
                 var position = client.ReadValue("/Channel/MachineAxis/measPos1[u1, 1]");

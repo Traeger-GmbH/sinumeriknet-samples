@@ -8,29 +8,18 @@ namespace Events.Messages
     public class Program
     {
         /// <summary>
-        /// This sample demonstrates how to implement an app which subscribes the events of the NCU (= PLC + NCK).
+        /// This sample demonstrates how to provide the texts of custom OEM alarms and messages
+        /// with a message provider of your own.
         /// </summary>
         public static void Main()
         {
             // Register a custom OEM message provider for the current UI culture (see
             // NcuEventMessage.Culture). Events for which no registered provider returns a
             // message use the default messages.
-            var oemProvider = new OemEventMessageProvider();
-            NcuEventMessage.RegisterProvider(oemProvider);
+            NcuEventMessage.RegisterProvider(new OemEventMessageProvider());
 
-            // To remove the custom message provider again:
-            ////NcuEventMessage.UnregisterProvider(oemProvider);
-
-            // In case you want to provide system and non-system messages using a resource file
-            // (the culture is determined from the file name if possible, otherwise the current
-            // UI culture is used):
-            ////NcuEventMessage.RegisterProvider(NcuEventMessageProvider.Load(@".\Messages.de-DE.txt"));
-
-            // To prepare a "template" resource file you can use:
-            ////((NcuEventMessageProvider)NcuEventMessage.Provider).Save(@".\Messages.en-US.txt");
-
-            // The following setup connects to a Sinumerik SolutionLine (Sl)
-            // Just replace "sl" with "pl" to connect to a Sinumerik PowerLine instead.
+            // The following setup connects to a SINUMERIK 840D sl. Replace "s840d.sl" with
+            // "s840d.pl" for a SINUMERIK 840D pl, or with "one" for a SINUMERIK ONE.
             using (var client = new SinumerikClient("s840d.sl://192.168.0.80")) {
                 client.Connect();
                 client.SubscribeEvents(HandleEvents);
